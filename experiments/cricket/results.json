@@ -1,0 +1,18 @@
+{
+  "matches": 8,
+  "weeks": 1,
+  "scorecard": {
+    "scouting_completeness_pct": {
+      "A": 62.5,
+      "B": 87.5
+    },
+    "chase_read_minutes": {
+      "A": 5.6,
+      "B": 9.4
+    },
+    "cost_per_match_report_x": {
+      "A": 1.0,
+      "B": 2.2
+    }
+  }
+}
