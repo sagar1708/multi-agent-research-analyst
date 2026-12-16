@@ -1,0 +1,23 @@
+# Orchestration
+langgraph>=0.2.60
+langchain-core>=0.3.0
+
+# LLM provider (Anthropic Claude). The stub provider needs none of this.
+langchain-anthropic>=0.3.0
+anthropic>=0.40.0
+
+# Retrieval: HTTP client, BM25 keyword ranking, numeric work
+httpx>=0.27.0
+rank-bm25>=0.2.2
+numpy>=1.26
+
+# Optional dense embeddings. The code lazy-imports this and falls back to a
+# built-in hashing embedder when it is missing, so tests run without it.
+sentence-transformers>=3.0.0
+
+# Web app and utilities
+streamlit>=1.37
+python-dotenv>=1.0.1
+
+# Tests
+pytest>=8.0
